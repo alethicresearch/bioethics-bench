@@ -36,9 +36,11 @@
         <a class="btn btn-ghost" href="https://reflectiveequilibrium.ai/app" target="_blank" rel="noopener">Open SACRE ↗</a>
         <a class="btn btn-ghost" href="https://github.com/alethicresearch/bioethics-bench" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
+      <!-- Temporarily hidden for double-anonymous manuscript review.
       <div class="hero-provenance">
         <div class="prov-item"><span class="prov-label">Introduced in</span><span class="prov-value"><a class="ilink" href="http://www.doingethicswithai.org" target="_blank" rel="noopener">Doing Ethics with AI</a></span></div>
       </div>
+      -->
       <div class="hero-partners">
         <span class="partners-label">In Collaboration With</span>
         <div class="partners-list">
@@ -153,6 +155,7 @@
     <p class="cta-contact">Questions or collaboration: <a href="mailto:research@alethic.ai">research@alethic.ai</a></p>
   </section>
 
+  <!-- Temporarily hidden for double-anonymous manuscript review.
   <section class="cite-bg" id="cite">
     <div class="wrap">
       <span class="section-label">Citation</span>
@@ -170,6 +173,7 @@
       </div>
     </div>
   </section>
+  -->
 
   <footer>
     <div class="foot"><span>Bioethics Bench</span><span><a href="https://github.com/alethicresearch/bioethics-bench" target="_blank" rel="noopener">GitHub</a></span></div>
@@ -181,6 +185,7 @@
       + encodeURIComponent('Bioethics Bench — stay updated')
       + '&body=' + encodeURIComponent('Please add this address to Bioethics Bench updates: ' + this.email.value);
   });
+  /* Temporarily disabled while citation block is hidden.
   document.getElementById('copy-bib').addEventListener('click', function () {
     var btn = this;
     navigator.clipboard.writeText(document.getElementById('bibtex').innerText).then(function () {
@@ -188,6 +193,7 @@
       setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
     });
   });
+  */
 </script>
 </body>
 </html>
