@@ -1,9 +1,17 @@
 name: Validate records
 
 on:
-  push:
   pull_request:
+  workflow_call:
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Main is checked by the Pages workflow using this same job.
+concurrency:
+  group: records-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   validate:
